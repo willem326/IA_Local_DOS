@@ -1,0 +1,18 @@
+BG = "#040704"
+PANEL = "#081008"
+PANEL_ALT = "#0C160C"
+BORDER = "#1D6423"
+FG = "#B8FF91"
+MUTED = "#6FA861"
+ACCENT = "#39FF14"
+CYAN = "#62D8FF"
+AMBER = "#FFB000"
+GREEN = "#00CC66"
+RED = "#FF6259"
+SELECT = "#173B19"
+WHITE = "#E6FFE0"
+
+FONT = ("Consolas", 11)
+FONT_SMALL = ("Consolas", 9)
+FONT_BOLD = ("Consolas", 11, "bold")
+FONT_TITLE = ("Consolas", 13, "bold")

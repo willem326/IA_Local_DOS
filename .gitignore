@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Runtime data and local secrets
+data/
+userdata/
+secrets.env
+preferences.json
+
+# Runtime logs
+*.log
+
+# Windows/PyInstaller build artifacts
+build/
+dist/
+release/
+*.spec
+.portable-tcl/

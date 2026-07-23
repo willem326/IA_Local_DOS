@@ -1,0 +1,89 @@
+{
+  "app": {
+    "title": "IA LOCAL DOS // CHAT OPENAI v1.0",
+    "window_width": 1040,
+    "window_height": 720,
+    "min_width": 780,
+    "min_height": 540,
+    "default_provider": "OPENAI [L2 2.5M/DIA]"
+  },
+  "updates": {
+    "enabled": true,
+    "timeout_seconds": 20
+  },
+  "generation": {
+    "temperature": 0.7,
+    "token_presets": {
+      "CORTA // 1K": 1024,
+      "NORMAL // 4K": 4096,
+      "LARGA // 8K": 8192
+    },
+    "default_token_preset": "NORMAL // 4K",
+    "history_message_limit": 5,
+    "request_timeout_seconds": 600,
+    "context_management": [
+      {
+        "type": "compaction",
+        "compact_threshold": 50000
+      }
+    ]
+  },
+  "usage": {
+    "enabled": true,
+    "admin_api_key_env": "OPENAI_ADMIN_KEY",
+    "usage_url": "https://api.openai.com/v1/organization/usage/completions",
+    "costs_url": "https://api.openai.com/v1/organization/costs",
+    "refresh_seconds": 300,
+    "request_timeout_seconds": 12,
+    "total_timeout_seconds": 28,
+    "quota_groups": {
+      "L1": {
+        "label": "GRATIS LVL 1",
+        "limit": 250000,
+        "provider": "OPENAI [L1 250K/DIA]"
+      },
+      "L2": {
+        "label": "GRATIS LVL 2",
+        "limit": 2500000,
+        "provider": "OPENAI [L2 2.5M/DIA]"
+      }
+    }
+  },
+  "providers": {
+    "OPENAI [L2 2.5M/DIA]": {
+      "label": "OPENAI // GRATIS LVL 2 // 2.5 MILLONES DE TOKENS POR DIA",
+      "api_key_env": "OPENAI_API_KEY",
+      "chat_completions_url": "https://api.openai.com/v1/chat/completions",
+      "responses_url": "https://api.openai.com/v1/responses",
+      "models": [
+        "gpt-5.4-mini",
+        "gpt-5-mini",
+        "gpt-4.1-mini",
+        "gpt-4o-mini"
+      ],
+      "default_model": "gpt-5.4-mini",
+      "supports_temperature": false,
+      "max_tokens_parameter": "max_completion_tokens",
+      "api_mode": "responses"
+    },
+    "OPENAI [L1 250K/DIA]": {
+      "label": "OPENAI // GRATIS LVL 1 // 250 MIL TOKENS POR DIA",
+      "api_key_env": "OPENAI_API_KEY",
+      "chat_completions_url": "https://api.openai.com/v1/chat/completions",
+      "responses_url": "https://api.openai.com/v1/responses",
+      "models": [
+        "gpt-5.4",
+        "gpt-5.2",
+        "gpt-5.1",
+        "gpt-5",
+        "gpt-5-chat-latest",
+        "gpt-4.1",
+        "gpt-4o"
+      ],
+      "default_model": "gpt-5.4",
+      "supports_temperature": false,
+      "max_tokens_parameter": "max_completion_tokens",
+      "api_mode": "responses"
+    }
+  }
+}
